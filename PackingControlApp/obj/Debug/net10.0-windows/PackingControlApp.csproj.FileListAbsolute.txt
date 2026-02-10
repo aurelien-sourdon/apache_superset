@@ -1,0 +1,15 @@
+/app/PackingControlApp/bin/Debug/net10.0-windows/PackingControlApp
+/app/PackingControlApp/bin/Debug/net10.0-windows/PackingControlApp.deps.json
+/app/PackingControlApp/bin/Debug/net10.0-windows/PackingControlApp.runtimeconfig.json
+/app/PackingControlApp/bin/Debug/net10.0-windows/PackingControlApp.dll
+/app/PackingControlApp/bin/Debug/net10.0-windows/PackingControlApp.pdb
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.GeneratedMSBuildEditorConfig.editorconfig
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.AssemblyInfoInputs.cache
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.AssemblyInfo.cs
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.csproj.CoreCompileInputs.cache
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.sourcelink.json
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.dll
+/app/PackingControlApp/obj/Debug/net10.0-windows/refint/PackingControlApp.dll
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.pdb
+/app/PackingControlApp/obj/Debug/net10.0-windows/PackingControlApp.genruntimeconfig.cache
+/app/PackingControlApp/obj/Debug/net10.0-windows/ref/PackingControlApp.dll
